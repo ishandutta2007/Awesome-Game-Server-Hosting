@@ -52,6 +52,7 @@ The table below lists top managed SaaS game server hosting providers sorted by *
 | **[Edgegap](https://edgegap.com/)** | Automated containerized game server deployment operating across 550+ global edge locations for sub-50ms latency. | **$0.012/hour** ($0.0002/minute) per active game server container. | **Free Forever Tier**: **$10 free monthly credit** (~800 server hours/month). | **Valuation: ~$15M** *(Series A VC Backed)* |
 | **[Shockbyte](https://shockbyte.com/)** | Indie and community game server hosting with instant setup, full FTP access, and automated modpack installers. | **$2.50/month** (1GB RAM entry plan). | **24-hour full refund period** *(No permanent free tier)*. | **Revenue: ~$15M ARR** *(High-Volume Host)* |
 | **[Gameye](https://gameye.com/)** | Multi-provider game server orchestration API allocating instant capacity across top bare-metal and cloud hosts. | **€0.015/hour** (~$0.016/hr) per core hour. | **14-day free trial** with 100 free server execution hours. | **Valuation: ~$10M** *(Growth Stage VC)* |
+| **[PepeHost](https://pepehost.eu/en/)** | Minecraft server hosting from Poland with Ryzen 9 9950X and DDR5 in Warsaw (OVH Anti-DDoS) and Intel i9-9900K in Germany, Pterodactyl-based panel, weekly billing with no subscription. | **€0.99/week** (4GB RAM, Basic) up to **€1.99/week** (Premium, Ryzen 9 9950X). | **Free 7-day test server** (3GB DDR5, no card needed). | **Small independent host** *(10,000+ registered accounts, bootstrapped)* |
 
 ---
 
